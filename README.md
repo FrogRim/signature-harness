@@ -1,6 +1,6 @@
 # Signature Harness (SH)
 
-개인용 goal-loop 하네스입니다. Codex와 Claude Code에서 같은 작업 철학을 쓰기 위해 만든 portable skill/runtime bundle이며, 핵심 목적은 하나입니다.
+개인 프로젝트로 만든 goal-loop 하네스입니다(Agent Verification Stack: HaltTrace + Signature Harness). 에이전트의 '완료' 선언을 자기 선언과 분리해 evidence와 Oracle 검증으로 다시 판정합니다. Codex와 Claude Code에서 같은 방식으로 쓰도록 만든 portable skill/runtime bundle이며, 핵심 목적은 하나입니다.
 
 ```text
 목표를 Seed로 고정하고, Active Slice로 좁히고, 실행 증거를 남긴 뒤, Oracle 검증을 통과할 때만 완료한다.
@@ -275,7 +275,7 @@ py scripts\sh_runtime.py run-evals --root . --suite evals\regression_tasks.jsonl
 
 현재 suite 기준:
 
-- benchmark: 23 tasks, 기본 3 trials
+- benchmark: 23 tasks, 기본 3 trials (이력서 표기 "benchmark 23 / regression 5"는 이 과제 수)
 - regression: 5 tasks, 기본 3 trials
 
 ## Repo 구성
